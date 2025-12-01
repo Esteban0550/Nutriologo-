@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@theme {
+  /* light theme */
+  --color-surface: var(--color-white);
+  --color-surface-alt: var(--color-gray-100);
+  --color-on-surface: var(--color-slate-600);
+  --color-on-surface-strong: var(--color-purple-800);
+  --color-primary: var(--color-orange-400);
+  --color-on-primary: var(--color-slate-100);
+  --color-secondary: var(--color-purple-600);
+  --color-on-secondary: var(--color-slate-100);
+  --color-outline: transparent;
+  --color-outline-strong: var(--color-orange-500);
+
+  /* dark theme */
+  --color-surface-dark: var(--color-black);
+  --color-surface-dark-alt: var(--color-gray-900);
+  --color-on-surface-dark: var(--color-violet-100);
+  --color-on-surface-dark-strong: var(--color-white);
+  --color-primary-dark: var(--color-lime-800);
+  --color-on-primary-dark: var(--color-black);
+  --color-secondary-dark: var(--color-fuchsia-600);
+  --color-on-secondary-dark: var(--color-white);
+  --color-outline-dark: var(--color-slate-700);
+  --color-outline-dark-strong: var(--color-purple-600);
+
+  /* shared colors */
+  --color-info: var(--color-sky-500);
+  --color-on-info: var(--color-slate-100);
+  --color-success: var(--color-green-400);
+  --color-on-success: var(--color-slate-900);
+  --color-warning: var(--color-amber-500);
+  --color-on-warning: var(--color-slate-900);
+  --color-danger: var(--color-red-500);
+  --color-on-danger: var(--color-slate-100);
+
+  /* border radius */
+  --radius-radius: var(--radius-xl);
+}
+
+/* Fallback values usando colores de Tailwind directamente */
+:root {
+  --color-surface: #ffffff;
+  --color-surface-alt: #f3f4f6;
+  --color-on-surface: #475569;
+  --color-on-surface-strong: #6b21a8;
+  --color-primary: #fb923c;
+  --color-on-primary: #f1f5f9;
+  --color-secondary: #9333ea;
+  --color-on-secondary: #f1f5f9;
+  --color-outline: transparent;
+  --color-outline-strong: #f97316;
+  --radius-radius: 0.75rem;
+}
+
+.dark {
+  --color-surface: #000000;
+  --color-surface-alt: #111827;
+  --color-on-surface: #ede9fe;
+  --color-on-surface-strong: #ffffff;
+  --color-primary: #365314;
+  --color-on-primary: #000000;
+  --color-secondary: #c026d3;
+  --color-on-secondary: #ffffff;
+  --color-outline: #475569;
+  --color-outline-strong: #9333ea;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Utility classes para screen reader only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
